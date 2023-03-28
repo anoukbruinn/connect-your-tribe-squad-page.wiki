@@ -10,3 +10,7 @@ Ik heb gekozen voor het 2e idee.
 
 ## Uitwerking
 Het design is een regenboog. Door op de balk van een kleur te klikken ga je naar een andere pagina waar de mensen staan waarvan dat hun lievelingskleur is. 
+
+## Andere keuze
+
+Na het maken van deze heb ik toch besloten om een ander ontwerp te kiezen
