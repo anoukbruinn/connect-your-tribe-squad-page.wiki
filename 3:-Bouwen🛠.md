@@ -31,9 +31,12 @@ app.set("view engine", "ejs");
 app.set("views", "./views");
 ```
 
-Bij ```js 
+Bij 
 
-const url = 'https://whois.fdnd.nl/api/v1/squad/' ```
+```Js 
+
+const url = 'https://whois.fdnd.nl/api/v1/squad/' 
+```
 
 is dit de link die alle gegevens download.
 
