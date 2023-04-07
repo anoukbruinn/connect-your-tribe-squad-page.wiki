@@ -16,6 +16,7 @@ Ik ga dit design bouwen aan de hand van alle programma's die ik heb geleerd gekr
     "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+```
 
 Ook zijn we begonnen met werken met API. dit is een verzameling van gegevens op basis waarvan een computerprogramma kan communiceren met een ander programma of onderdeel, dit wordt gedaan door een link toe te voegen. Op deze manier.
 
