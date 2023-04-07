@@ -20,4 +20,21 @@ Ik ga dit design bouwen aan de hand van alle programma's die ik heb geleerd gekr
 
 Ook zijn we begonnen met werken met API. dit is een verzameling van gegevens op basis waarvan een computerprogramma kan communiceren met een ander programma of onderdeel, dit wordt gedaan door een link toe te voegen. Op deze manier.
 
+```Js
+// Create a new Express app
+const app = express();
+
+const url = 'https://whois.fdnd.nl/api/v1/squad/'
+
+// Set EJS as the template engine and specify the views directory
+app.set("view engine", "ejs");
+app.set("views", "./views");
+```
+
+Bij ```js 
+
+const url = 'https://whois.fdnd.nl/api/v1/squad/' ```
+
+is dit de link die alle gegevens download.
+
 
