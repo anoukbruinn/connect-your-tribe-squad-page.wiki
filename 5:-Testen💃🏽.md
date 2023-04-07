@@ -1,1 +1,1 @@
-xx
+Het testen van mijn website. Via npm start krijg je dan een link. Localhost8000/... was mijn link. Via deze link kon ik de hele tijd mijn website testen. 
